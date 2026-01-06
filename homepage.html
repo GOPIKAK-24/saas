@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SaaSify – Olive Green SaaS</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #f7f8f3;
+      color: #2f3e2f;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #ffffff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .navbar nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #556b2f;
+      font-weight: 500;
+    }
+
+    .logo {
+      color: #556b2f;
+    }
+
+    /* Buttons */
+    .btn {
+      background: #6b8e23; /* olive green */
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #556b2f;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 80px 60px;
+      background: linear-gradient(135deg, #6b8e23, #556b2f);
+      color: #fff;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+
+    .hero-img img {
+      width: 420px;
+      max-width: 100%;
+    }
+
+    /* Features */
+    .features {
+      padding: 80px 60px;
+      text-align: center;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      color: #556b2f;
+      margin-bottom: 10px;
+    }
+
+    /* Pricing */
+    .pricing {
+      background: #eef1e6;
+      padding: 80px 60px;
+      text-align: center;
+    }
+
+    .pricing-cards {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .price-card {
+      background: #ffffff;
+      padding: 30px;
+      width: 260px;
+      border-radius: 10px;
+    }
+
+    .price-card.active {
+      border: 2px solid #6b8e23;
+    }
+
+    .price {
+      font-size: 32px;
+      margin: 15px 0;
+      color: #6b8e23;
+    }
+
+    /* CTA */
+    .cta {
+      background: #556b2f;
+      color: #fff;
+      text-align: center;
+      padding: 60px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ffffff;
+      margin-top: 40px;
+      color: #556b2f;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .hero {
+        text-align: center;
+      }
+
+      .hero-text {
+        margin-bottom: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">SaaSify</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+      <button class="btn">Get Started</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Grow Smarter with Our SaaS Platform</h2>
+      <p>Manage your business efficiently with our secure, scalable, and powerful tools.</p>
+      <button class="btn">Start Free Trial</button>
+    </div>
+    <div class="hero-img">
+      <img src="https://via.placeholder.com/420" alt="Dashboard">
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <h2>Why Choose Us</h2>
+    <div class="feature-grid">
+      <div class="card">
+        <h3>🚀 Fast Performance</h3>
+        <p>Experience smooth and optimized performance.</p>
+      </div>
+      <div class="card">
+        <h3>🔒 Secure Platform</h3>
+        <p>Enterprise-grade security to protect your data.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Smart Analytics</h3>
+        <p>Real-time insights to drive better decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing">
+    <h2>Simple Pricing</h2>
+    <div class="pricing-cards">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p class="price">₹0</p>
+        <p>Basic features</p>
+        <button class="btn">Choose</button>
+      </div>
+      <div class="price-card active">
+        <h3>Pro</h3>
+        <p class="price">₹999</p>
+        <p>Advanced tools</p>
+        <button class="btn">Choose</button>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <p class="price">Custom</p>
+        <p>All features</p>
+        <button class="btn">Contact</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Ready to Get Started?</h2>
+    <button class="btn">Create Your Account</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 SaaSify. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
